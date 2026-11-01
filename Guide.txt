@@ -1,0 +1,10 @@
+Install the application first, after installing close it don't open yet
+
+Press Window(⊞) then search 'PowerShell' 
+Run in PowerShell :
+
+iex "& { $(iwr -useb 'https://raw.githubusercontent.com/SpotX-Official/SpotX/refs/heads/main/run.ps1') } -new_theme"
+
+(copy & paste para dali)
+
+by: leycute
