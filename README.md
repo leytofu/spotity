@@ -30,13 +30,7 @@ The installer also asks if you want Spicetify Marketplace (browse themes/extensi
 
 ## 3. Apply it
 
-Close Spotify, open a **new** PowerShell/Terminal window, then run:
-
-```sh
-spicetify backup apply
-```
-
-Open Spotify again — it should be patched.
+Close Spotify, then open.
 
 ## 4. Install the plugins
 
