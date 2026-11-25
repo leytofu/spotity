@@ -59,7 +59,7 @@ Close Spotify and open it again so the theme and add-ons load.
 
 - Copy-paste the whole line (para dali). Don't retype it.
 - Run PowerShell normally — not as Administrator.
-- Keep Spotify closed while a `spicetify` command runs.
+- Keep Spotify closed while a command runs.
 
 ---
 
