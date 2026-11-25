@@ -1,6 +1,25 @@
 SPICETIFY SETUP GUIDE by leyyyy 
 ===============================
 
+0. GET THE FILES (skip if you already have this folder)
+   Pick either way.
+
+   WITH GIT
+   --------
+   Install Git, open PowerShell/Terminal, then run:
+
+      git clone https://github.com/leytofu/spotity.git
+
+   WITHOUT GIT (ZIP)
+   -----------------
+   Open https://github.com/leytofu/spotity in a browser, click the green
+   "<> Code" button, then "Download ZIP". Right-click the downloaded ZIP,
+   choose "Extract All" (Windows) or double-click it (macOS), and open the
+   extracted "spotity-main" folder.
+
+   The extracted/cloned folder is the "spotity" folder used below — the
+   Spotify installer is inside.
+
 1. INSTALL SPOTIFY
    - Windows: run the Spotify installer in this folder.
    - Already have Spotify? Uninstall it, then install the new one.
