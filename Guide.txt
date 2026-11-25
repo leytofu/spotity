@@ -1,10 +1,60 @@
-Install the application first, after installing close it don't open yet
+SPICETIFY SETUP GUIDE by leyyyy 
+===============================
 
-Press Window(⊞) then search 'PowerShell' 
-Run in PowerShell :
+1. INSTALL SPOTIFY
+   - Windows: run the Spotify installer in this folder.
+   - Already have Spotify? Uninstall it, then install the new one.
+   - Open Spotify once, log in, and wait ~1 minute so it creates its
+     files. Then close it completely.
 
-iex "& { $(iwr -useb 'https://raw.githubusercontent.com/SpotX-Official/SpotX/refs/heads/main/run.ps1') } -new_theme"
+2. INSTALL SPICETIFY
 
-(copy & paste para dali)
+   WINDOWS
+   ------
+   a. Press Win (⊞), type "PowerShell", open it.
+   b. Paste this line and press Enter:
 
-by: leycute
+      iwr -useb https://raw.githubusercontent.com/spicetify/cli/main/install.ps1 | iex
+
+   MACOS / LINUX
+   -------------
+   a. Open Terminal.
+   b. Paste this line and press Enter:
+
+      curl -fsSL https://raw.githubusercontent.com/spicetify/cli/main/install.sh | sh
+
+   The installer also asks if you want Spicetify Marketplace
+   (browse themes/extensions inside Spotify). Answer Yes.
+
+3. APPLY IT
+   Close Spotify, open a NEW PowerShell/Terminal window, then run:
+
+   spicetify backup apply
+
+4. INSTALL THE PLUGINS
+   Look at the top-left of Spotify: click the basket (Marketplace) icon,
+   search each name below, and press Install.
+
+   EXTENSIONS
+   - Auto Skip Videos
+   - adblockify
+
+   THEME
+   - Hazy
+
+   SNIPPETS
+   - Disable Homepage Recommendations
+   - Hide made by for you
+   - Remove Popular sections from homepage
+
+5. FINISH
+   Close Spotify and open it again so the theme and add-ons load.
+
+
+TIPS
+-----
+• Copy-paste the whole line (para dali). Don't retype it.
+• Run PowerShell normally — not as Administrator.
+• Keep Spotify closed while a spicetify command runs.
+
+by: leycute :)
